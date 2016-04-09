@@ -22,7 +22,8 @@ The process for contributing to fn.py is as follows:
 
 ### Style
 
-In general, the [PEP-8](https://www.python.org/dev/peps/pep-0008/) style guide should be used with the following additions:
+The [PEP-8](https://www.python.org/dev/peps/pep-0008/) style guide should be used with the following additions:
 
   - Limit all lines to a maximum of *99* characters.
   - `import` statements should follow the [Reddit import style](https://github.com/reddit/reddit/wiki/PythonImportGuidelines)
+  - When in doubt, use the [Zen of Python](https://www.python.org/dev/peps/pep-0020/)
