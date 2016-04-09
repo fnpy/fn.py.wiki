@@ -5,7 +5,7 @@
 
 ## Preface
 
-The fn.py project is an active fork of [kachayev's fn.py](https://github.com/kachayev/fn.py). Several efforts were made to continue developing the original repository, but after 2 years of reported bugs and unapproved pull requests with no response it was time to move on.
+The fn.py project is an active fork of [kachayev's fn.py](https://github.com/kachayev/fn.py). Several efforts were made to continue developing the original repository, but after 2 years of reported bugs and unapproved pull requests with it was time to move on.
 
 Kachayev's original goal for `fn.py` was an implementation of missing functional programming features in Python. The fn.py team echoes this intent by maintaining the currently provided features and building out new features for the FP Python community.
 
